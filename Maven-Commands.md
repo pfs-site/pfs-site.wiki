@@ -1,6 +1,6 @@
 These are helpfull maven command when building and running the project.
 
-mvn clean install
+`mvn clean install`
 Builds the project
 
 Further parameters
