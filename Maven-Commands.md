@@ -4,6 +4,7 @@ These are helpfull maven command when building and running the project.
 Builds the project
 
 Further parameters
+------------------
 
 `-Djrebel`
 Prepares the use of JRebel. Needs "REBEL_HOME" to point to a directory with "jrebel.jar".
